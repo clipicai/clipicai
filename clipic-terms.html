@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Use – Clipic</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0c0c0f;
+      --surface: #131317;
+      --border: #222228;
+      --accent: #7c6af7;
+      --accent-soft: rgba(124,106,247,0.12);
+      --text: #e8e8f0;
+      --muted: #888899;
+      --heading-font: 'Playfair Display', serif;
+      --body-font: 'DM Sans', sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--body-font);
+      font-weight: 300;
+      line-height: 1.8;
+      min-height: 100vh;
+    }
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(20px);
+      background: rgba(12,12,15,0.85);
+      border-bottom: 1px solid var(--border);
+      padding: 20px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo {
+      font-family: var(--heading-font);
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--text);
+      text-decoration: none;
+      letter-spacing: -0.02em;
+    }
+    .logo span { color: var(--accent); }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 400;
+      margin-left: 28px;
+      transition: color 0.2s;
+    }
+    nav a:hover { color: var(--text); }
+
+    .hero {
+      position: relative;
+      z-index: 1;
+      padding: 80px 40px 50px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .hero-label {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid rgba(124,106,247,0.3);
+      padding: 5px 14px;
+      border-radius: 20px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      font-family: var(--heading-font);
+      font-size: clamp(2.4rem, 5vw, 3.6rem);
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      margin-bottom: 16px;
+    }
+    .hero-meta {
+      color: var(--muted);
+      font-size: 0.875rem;
+      border-left: 2px solid var(--accent);
+      padding-left: 14px;
+    }
+
+    .content {
+      position: relative;
+      z-index: 1;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 40px 100px;
+    }
+
+    .section {
+      margin-bottom: 52px;
+      padding: 36px 40px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      position: relative;
+      overflow: hidden;
+    }
+    .section::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent) 0%, transparent 60%);
+    }
+
+    .section-num {
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
+
+    h2 {
+      font-family: var(--heading-font);
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 18px;
+      color: var(--text);
+    }
+
+    p { margin-bottom: 14px; color: #c8c8d8; font-size: 0.935rem; }
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      margin: 12px 0 14px;
+      padding: 0;
+    }
+    ul li {
+      padding: 8px 0 8px 20px;
+      position: relative;
+      font-size: 0.935rem;
+      color: #c8c8d8;
+      border-bottom: 1px solid var(--border);
+    }
+    ul li:last-child { border-bottom: none; }
+    ul li::before {
+      content: '›';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .highlight-box {
+      background: var(--accent-soft);
+      border: 1px solid rgba(124,106,247,0.25);
+      border-radius: 10px;
+      padding: 18px 22px;
+      margin: 18px 0;
+      font-size: 0.9rem;
+      color: #d0cef8;
+    }
+
+    .caps-block {
+      font-size: 0.82rem;
+      color: #a0a0b8;
+      line-height: 1.7;
+      background: rgba(0,0,0,0.3);
+      border-left: 3px solid var(--accent);
+      padding: 14px 18px;
+      margin: 14px 0;
+      border-radius: 0 8px 8px 0;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    footer {
+      position: relative;
+      z-index: 1;
+      border-top: 1px solid var(--border);
+      padding: 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    footer .logo { font-size: 1.1rem; }
+    .footer-links { display: flex; gap: 24px; }
+    .footer-links a { color: var(--muted); font-size: 0.85rem; }
+    .footer-copy { color: var(--muted); font-size: 0.8rem; width: 100%; }
+
+    @media (max-width: 640px) {
+      header { padding: 16px 20px; }
+      .hero { padding: 48px 20px 32px; }
+      .content { padding: 0 20px 60px; }
+      .section { padding: 24px 22px; }
+      footer { padding: 28px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <a href="#" class="logo">Clip<span>ic</span></a>
+  <nav>
+    <a href="clipic-terms.html">Terms</a>
+    <a href="clipic-privacy.html">Privacy</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="hero-label">Legal</div>
+  <h1>Terms of Use</h1>
+  <div class="hero-meta">Last Updated: January 2026</div>
+</div>
+
+<div class="content">
+
+  <div class="section">
+    <div class="section-num">I</div>
+    <h2>Introduction</h2>
+    <p>These Terms of Use and End User License Agreement (collectively, the "Agreement") constitute a legally binding agreement between you ("you," "your," or "user") and Clipic ("we," "us," or "our") concerning your access to and use of the Clipic mobile application (the "App").</p>
+    <div class="highlight-box">
+      Please read this Agreement carefully before downloading, installing, or using the App. By using the App, you indicate that you have read, understood, and accepted this Agreement.
+    </div>
+    <p>If you do not accept this Agreement, you must not download, install, or use the App and must remove it from your device immediately.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">II</div>
+    <h2>Changes to This Agreement</h2>
+    <p>We reserve the right to modify this Agreement at any time at our sole discretion. We will keep you informed about changes by updating this Agreement. You waive any right to receive specific notice of each change. Your continued use of the App after a revised Agreement is posted constitutes your acceptance of the changes. It is your responsibility to review this Agreement periodically.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">III</div>
+    <h2>Eligibility</h2>
+    <p>To use the App, you must be at least 18 years of age. Users between the ages of 13 and 17 may use the App only with prior parental or guardian consent and under direct supervision. Persons under the age of 13 are not permitted to download, install, or use the App.</p>
+    <p>By using the App, you affirm that you are 18 years of age or older, or an emancipated minor, or possess valid parental or guardian consent, and that you are fully able and competent to enter into this Agreement.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">IV</div>
+    <h2>About the App</h2>
+    <p>Clipic is a mobile application designed to help users create, edit, and enhance video and image content using AI-powered tools. The App is intended for personal, non-commercial use only. You shall use the App solely for the purposes described herein.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">V</div>
+    <h2>Privacy Policy</h2>
+    <p>Your privacy is important to us. Our Privacy Policy explains how we collect, use, and protect your personal data. By accessing and using the App, you are deemed to have accepted our Privacy Policy. Please read it carefully at <a href="clipic-privacy.html">our Privacy Policy page</a>. If you disagree with any part of the Privacy Policy, you must stop using the App immediately.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">VI</div>
+    <h2>End User License Agreement</h2>
+    <p>By using the App, you agree to respect our intellectual property rights and those of third parties. Subject to your compliance with this Agreement, we grant you a limited, non-exclusive, non-transferable, non-sublicensable, revocable license to access and use the App solely for personal, non-commercial purposes.</p>
+    <p>All source code, design, content, images, graphics, sounds, video, names, logos, and trademarks within the App are protected by copyright and other applicable laws and belong to Clipic and/or our partners or contracted third parties. These materials may not be copied, reproduced, distributed, sold, published, or transmitted without our express written permission.</p>
+    <p>This license does not transfer any ownership or title to you. All rights not expressly granted herein are reserved.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">VII</div>
+    <h2>Prohibited Behavior</h2>
+    <p>You agree not to use the App in any way that:</p>
+    <ul>
+      <li>Is unlawful, illegal, or unauthorized</li>
+      <li>Is defamatory, obscene, or offensive toward any person</li>
+      <li>Infringes any copyright, database right, or trademark of any person</li>
+      <li>Promotes or assists any unlawful act, including copyright infringement or computer misuse</li>
+      <li>Involves reverse engineering, decompiling, or disassembling the App</li>
+      <li>Involves distributing, lending, or sublicensing the App to third parties</li>
+      <li>Misuses any trademarks or other content displayed in the App</li>
+      <li>Attempts to use the App for malicious or fraudulent purposes</li>
+    </ul>
+    <p>We reserve the right to take all legal measures available to us against users who violate this Agreement.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">VIII</div>
+    <h2>Availability and Accuracy</h2>
+    <p>To use the App, you need a compatible iOS or Android device and internet access. We do not warrant that the App will be compatible with all hardware and software. We make no guarantee that your access to the App will be uninterrupted, timely, or error-free. We may change, update, suspend, or discontinue the App at any time without notice.</p>
+    <p>You warrant that any information you submit to us is true, accurate, and complete, and you agree to keep it current at all times.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">IX</div>
+    <h2>Subscriptions and Charges</h2>
+    <p>Clipic is available to download for free and includes access to basic features. Access to premium features requires a paid subscription. Full pricing details are available on the App's store page.</p>
+    <ul>
+      <li>A free trial period may be offered as shown on the signup screen</li>
+      <li>You will be automatically charged unless you cancel at least 24 hours before the trial ends</li>
+      <li>Subscriptions auto-renew unless cancelled at least 24 hours before the renewal date</li>
+      <li>Manage or cancel subscriptions via your iOS or Android account settings</li>
+      <li>Removing the App from your device does not cancel your subscription</li>
+      <li>No cancellation is permitted during an active subscription period</li>
+    </ul>
+    <p>All prices are in U.S. dollars and may vary by country. We reserve the right to modify subscription plans at any time.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">X</div>
+    <h2>Third-Party Websites and Resources</h2>
+    <p>The App may link to third-party websites or services. We have no control over and accept no responsibility for the content of any such third-party sites. Those linked sites are provided "as is" for your convenience only. You assume all risk arising from your use of third-party websites or resources. Queries or complaints relating to third-party services must be directed to the relevant third-party operator.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">XI</div>
+    <h2>Disclaimer of Warranties</h2>
+    <div class="caps-block">
+      YOUR USE OF THE APP AND ITS SERVICES IS AT YOUR SOLE RISK. THE SERVICES AND ALL MATERIALS, INFORMATION, SOFTWARE, AND CONTENT ARE PROVIDED "AS IS" AND "AS AVAILABLE." WE MAKE NO WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, TECHNICAL COMPATIBILITY, OR FITNESS FOR A PARTICULAR PURPOSE. WE DO NOT WARRANT THAT THE APP WILL BE UNINTERRUPTED, ERROR-FREE, OR FREE OF VIRUSES OR HARMFUL COMPONENTS.
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-num">XII</div>
+    <h2>Limitation of Liability</h2>
+    <div class="caps-block">
+      IN NO EVENT SHALL WE BE LIABLE FOR ANY DIRECT OR INDIRECT DAMAGES ARISING OUT OF OR IN ANY WAY RELATED TO THE APP OR ITS SERVICES. WE SHALL NOT BE LIABLE UNDER ANY CIRCUMSTANCES FOR SPECIAL, CONSEQUENTIAL, INCIDENTAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR LOSS OF PROFIT OR REVENUES, EVEN IF WE HAVE BEEN SPECIFICALLY ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. WE SHALL NOT BE LIABLE FOR DAMAGES RELATING TO PRODUCTS, SERVICES, OR INFORMATION PROVIDED BY THIRD PARTIES ACCESSED THROUGH THE APP.
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-num">XIII</div>
+    <h2>Legal Compliance</h2>
+    <p>You represent and warrant that: (i) you are not located in a country subject to a U.S. Government embargo or designated as a "terrorist supporting" country; and (ii) you are not listed on any U.S. Government prohibited or restricted parties list.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">XIV</div>
+    <h2>Third-Party Beneficiary</h2>
+    <p>You acknowledge and agree that Apple and Apple's subsidiaries are third-party beneficiaries of this Agreement, and upon your acceptance, Apple will have the right to enforce this Agreement as a third-party beneficiary.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">XV</div>
+    <h2>Governing Law and Dispute Resolution</h2>
+    <p>This Agreement shall be governed by and construed in accordance with the laws of the State of New York, without regard to choice of law principles. Any claims shall be decided exclusively by courts of competent jurisdiction in New York, New York.</p>
+    <p>If you wish to seek relief from us, you agree to waive the ability to pursue class action. For any dispute, both parties agree to first send a written notice providing a reasonable description of the dispute and a proposed resolution. We will engage in good-faith dialogue for up to sixty (60) days before commencing formal legal proceedings.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">XVI</div>
+    <h2>Termination</h2>
+    <p>We reserve the right to terminate this Agreement at any time at our sole discretion. Upon termination: (a) all rights and licenses granted to you will immediately terminate; and (b) you must cease all use of the App.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">XVII</div>
+    <h2>Severability</h2>
+    <p>If any provision of this Agreement is found to be illegal, invalid, or unenforceable, that provision will be modified to the minimum extent necessary or, if not possible, deleted. The remaining provisions will continue in full force and effect. You may not assign or transfer your rights or obligations under this Agreement to any other person.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">XVIII</div>
+    <h2>Contact Information</h2>
+    <p>If you have any questions about this Agreement or the App, please contact us:</p>
+    <p>📧 <a href="mailto:support@clipic.app">support@clipic.app</a></p>
+    <p>Copyright © 2026 Clipic. All Rights Reserved.</p>
+  </div>
+
+</div>
+
+<footer>
+  <a href="#" class="logo">Clip<span>ic</span></a>
+  <div class="footer-links">
+    <a href="clipic-terms.html">Terms of Use</a>
+    <a href="clipic-privacy.html">Privacy Policy</a>
+  </div>
+  <div class="footer-copy">Copyright © 2026 Clipic. All rights reserved.</div>
+</footer>
+
+</body>
+</html>
