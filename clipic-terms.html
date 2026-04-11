@@ -35,7 +35,6 @@
       pointer-events: none;
       z-index: 0;
     }
-
     header {
       position: sticky;
       top: 0;
@@ -66,7 +65,6 @@
       transition: color 0.2s;
     }
     nav a:hover { color: var(--text); }
-
     .hero {
       position: relative;
       z-index: 1;
@@ -101,7 +99,6 @@
       border-left: 2px solid var(--accent);
       padding-left: 14px;
     }
-
     .content {
       position: relative;
       z-index: 1;
@@ -109,7 +106,6 @@
       margin: 0 auto;
       padding: 0 40px 100px;
     }
-
     .section {
       margin-bottom: 52px;
       padding: 36px 40px;
@@ -126,7 +122,6 @@
       height: 2px;
       background: linear-gradient(90deg, var(--accent) 0%, transparent 60%);
     }
-
     .section-num {
       font-size: 0.7rem;
       letter-spacing: 0.2em;
@@ -135,7 +130,6 @@
       font-weight: 500;
       margin-bottom: 12px;
     }
-
     h2 {
       font-family: var(--heading-font);
       font-size: 1.45rem;
@@ -144,10 +138,8 @@
       margin-bottom: 18px;
       color: var(--text);
     }
-
     p { margin-bottom: 14px; color: #c8c8d8; font-size: 0.935rem; }
     p:last-child { margin-bottom: 0; }
-
     ul {
       list-style: none;
       margin: 12px 0 14px;
@@ -168,7 +160,6 @@
       color: var(--accent);
       font-weight: 700;
     }
-
     .highlight-box {
       background: var(--accent-soft);
       border: 1px solid rgba(124,106,247,0.25);
@@ -178,7 +169,6 @@
       font-size: 0.9rem;
       color: #d0cef8;
     }
-
     .caps-block {
       font-size: 0.82rem;
       color: #a0a0b8;
@@ -189,10 +179,8 @@
       margin: 14px 0;
       border-radius: 0 8px 8px 0;
     }
-
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
-
     footer {
       position: relative;
       z-index: 1;
@@ -208,7 +196,6 @@
     .footer-links { display: flex; gap: 24px; }
     .footer-links a { color: var(--muted); font-size: 0.85rem; }
     .footer-copy { color: var(--muted); font-size: 0.8rem; width: 100%; }
-
     @media (max-width: 640px) {
       header { padding: 16px 20px; }
       .hero { padding: 48px 20px 32px; }
@@ -237,146 +224,73 @@
 <div class="content">
 
   <div class="section">
-    <div class="section-num">I</div>
-    <h2>Introduction</h2>
-    <p>These Terms of Use and End User License Agreement (collectively, the "Agreement") constitute a legally binding agreement between you ("you," "your," or "user") and Clipic ("we," "us," or "our") concerning your access to and use of the Clipic mobile application (the "App").</p>
+    <div class="section-num">Intro</div>
+    <h2>Overview</h2>
+    <p>These terms and conditions apply to the Clipic app (hereby referred to as "Application") for mobile devices, created by Clipic (hereby referred to as "Service Provider") as a Freemium service.</p>
+    <p>Upon downloading or utilizing the Application, you are automatically agreeing to the following terms. It is strongly advised that you thoroughly read and understand these terms prior to using the Application. Unauthorized copying or modification of the Application, any part of the Application, or our trademarks is strictly prohibited. Any attempts to extract the source code of the Application, translate the Application into other languages, or create derivative versions are not permitted.</p>
+    <p>All trademarks, copyrights, database rights, and other intellectual property rights related to the Application remain the property of the Service Provider.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">1</div>
+    <h2>Use of the Application</h2>
+    <p>The Service Provider is dedicated to ensuring that the Application is as beneficial and efficient as possible. As such, they reserve the right to modify the Application or charge for their services at any time and for any reason. The Service Provider assures you that any charges for the Application or its services will be clearly communicated to you.</p>
+    <p>The Application stores and processes personal data that you have provided to the Service Provider in order to provide the Service. When you use AI-powered features, your uploads and prompts are processed by third-party AI service providers to generate your results. It is your responsibility to maintain the security of your phone and access to the Application.</p>
+    <p>The Service Provider strongly advises against jailbreaking or rooting your phone, which involves removing software restrictions and limitations imposed by the official operating system of your device. Such actions could expose your phone to malware, viruses, and malicious programs, compromise your phone's security features, and may result in the Application not functioning correctly or at all.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">2</div>
+    <h2>Third-Party Services</h2>
+    <p>Please note that the Application utilizes third-party services that have their own Terms and Conditions. Below are links to the Terms and Conditions of the third-party service providers used by the Application:</p>
+    <ul>
+      <li><a href="https://policies.google.com/terms" target="_blank">Google Play Services</a></li>
+      <li><a href="https://developers.google.com/admob/terms" target="_blank">AdMob</a></li>
+      <li><a href="https://www.google.com/analytics/terms/" target="_blank">Google Analytics for Firebase</a></li>
+      <li><a href="https://firebase.google.com/terms/crashlytics" target="_blank">Firebase Crashlytics</a></li>
+      <li><a href="https://www.facebook.com/legal/terms/plain_text_terms" target="_blank">Facebook</a></li>
+      <li><a href="https://amplitude.com/terms" target="_blank">Amplitude</a></li>
+      <li><a href="https://www.revenuecat.com/terms" target="_blank">RevenueCat</a></li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-num">3</div>
+    <h2>Internet and Data Charges</h2>
+    <p>Please be aware that the Service Provider does not assume responsibility for certain aspects. Some functions of the Application require an active internet connection, which can be Wi-Fi or provided by your mobile network provider. The Service Provider cannot be held responsible if the Application does not function at full capacity due to lack of access to Wi-Fi or if you have exhausted your data allowance.</p>
+    <p>If you are using the application outside of a Wi-Fi area, please be aware that your mobile network provider's agreement terms still apply. Consequently, you may incur charges from your mobile provider for data usage during the connection to the application, or other third-party charges. By using the application, you accept responsibility for any such charges, including roaming data charges if you use the application outside of your home territory without disabling data roaming. If you are not the bill payer for the device on which you are using the application, they assume that you have obtained permission from the bill payer.</p>
+    <p>Similarly, the Service Provider cannot always assume responsibility for your usage of the application. For instance, it is your responsibility to ensure that your device remains charged. If your device runs out of battery and you are unable to access the Service, the Service Provider cannot be held responsible.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">4</div>
+    <h2>Accuracy and Updates</h2>
+    <p>In terms of the Service Provider's responsibility for your use of the application, it is important to note that while they strive to ensure that it is updated and accurate at all times, they do rely on third parties to provide information to them so that they can make it available to you. The Service Provider accepts no liability for any loss, direct or indirect, that you experience as a result of relying entirely on this functionality of the application.</p>
+    <p>The Service Provider may wish to update the application at some point. The application is currently available as per the requirements for the operating system and may change, and you will need to download the updates if you want to continue using the application. The Service Provider does not guarantee that it will always update the application so that it is relevant to you and/or compatible with the particular operating system version installed on your device. However, you agree to always accept updates to the application when offered to you.</p>
+    <p>The Service Provider may also wish to cease providing the application and may terminate its use at any time without providing termination notice to you. Unless they inform you otherwise, upon any termination: (a) the rights and licenses granted to you in these terms will end; (b) you must cease using the application, and (if necessary) delete it from your device.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">5</div>
+    <h2>Changes to These Terms</h2>
+    <p>The Service Provider may periodically update these Terms and Conditions. Therefore, you are advised to review this page regularly for any changes. The Service Provider will notify you of any changes by posting the new Terms and Conditions on this page.</p>
     <div class="highlight-box">
-      Please read this Agreement carefully before downloading, installing, or using the App. By using the App, you indicate that you have read, understood, and accepted this Agreement.
-    </div>
-    <p>If you do not accept this Agreement, you must not download, install, or use the App and must remove it from your device immediately.</p>
-  </div>
-
-  <div class="section">
-    <div class="section-num">II</div>
-    <h2>Changes to This Agreement</h2>
-    <p>We reserve the right to modify this Agreement at any time at our sole discretion. We will keep you informed about changes by updating this Agreement. You waive any right to receive specific notice of each change. Your continued use of the App after a revised Agreement is posted constitutes your acceptance of the changes. It is your responsibility to review this Agreement periodically.</p>
-  </div>
-
-  <div class="section">
-    <div class="section-num">III</div>
-    <h2>Eligibility</h2>
-    <p>To use the App, you must be at least 18 years of age. Users between the ages of 13 and 17 may use the App only with prior parental or guardian consent and under direct supervision. Persons under the age of 13 are not permitted to download, install, or use the App.</p>
-    <p>By using the App, you affirm that you are 18 years of age or older, or an emancipated minor, or possess valid parental or guardian consent, and that you are fully able and competent to enter into this Agreement.</p>
-  </div>
-
-  <div class="section">
-    <div class="section-num">IV</div>
-    <h2>About the App</h2>
-    <p>Clipic is a mobile application designed to help users create, edit, and enhance video and image content using AI-powered tools. The App is intended for personal, non-commercial use only. You shall use the App solely for the purposes described herein.</p>
-  </div>
-
-  <div class="section">
-    <div class="section-num">V</div>
-    <h2>Privacy Policy</h2>
-    <p>Your privacy is important to us. Our Privacy Policy explains how we collect, use, and protect your personal data. By accessing and using the App, you are deemed to have accepted our Privacy Policy. Please read it carefully at <a href="clipic-privacy.html">our Privacy Policy page</a>. If you disagree with any part of the Privacy Policy, you must stop using the App immediately.</p>
-  </div>
-
-  <div class="section">
-    <div class="section-num">VI</div>
-    <h2>End User License Agreement</h2>
-    <p>By using the App, you agree to respect our intellectual property rights and those of third parties. Subject to your compliance with this Agreement, we grant you a limited, non-exclusive, non-transferable, non-sublicensable, revocable license to access and use the App solely for personal, non-commercial purposes.</p>
-    <p>All source code, design, content, images, graphics, sounds, video, names, logos, and trademarks within the App are protected by copyright and other applicable laws and belong to Clipic and/or our partners or contracted third parties. These materials may not be copied, reproduced, distributed, sold, published, or transmitted without our express written permission.</p>
-    <p>This license does not transfer any ownership or title to you. All rights not expressly granted herein are reserved.</p>
-  </div>
-
-  <div class="section">
-    <div class="section-num">VII</div>
-    <h2>Prohibited Behavior</h2>
-    <p>You agree not to use the App in any way that:</p>
-    <ul>
-      <li>Is unlawful, illegal, or unauthorized</li>
-      <li>Is defamatory, obscene, or offensive toward any person</li>
-      <li>Infringes any copyright, database right, or trademark of any person</li>
-      <li>Promotes or assists any unlawful act, including copyright infringement or computer misuse</li>
-      <li>Involves reverse engineering, decompiling, or disassembling the App</li>
-      <li>Involves distributing, lending, or sublicensing the App to third parties</li>
-      <li>Misuses any trademarks or other content displayed in the App</li>
-      <li>Attempts to use the App for malicious or fraudulent purposes</li>
-    </ul>
-    <p>We reserve the right to take all legal measures available to us against users who violate this Agreement.</p>
-  </div>
-
-  <div class="section">
-    <div class="section-num">VIII</div>
-    <h2>Availability and Accuracy</h2>
-    <p>To use the App, you need a compatible iOS or Android device and internet access. We do not warrant that the App will be compatible with all hardware and software. We make no guarantee that your access to the App will be uninterrupted, timely, or error-free. We may change, update, suspend, or discontinue the App at any time without notice.</p>
-    <p>You warrant that any information you submit to us is true, accurate, and complete, and you agree to keep it current at all times.</p>
-  </div>
-
-  <div class="section">
-    <div class="section-num">IX</div>
-    <h2>Subscriptions and Charges</h2>
-    <p>Clipic is available to download for free and includes access to basic features. Access to premium features requires a paid subscription. Full pricing details are available on the App's store page.</p>
-    <ul>
-      <li>A free trial period may be offered as shown on the signup screen</li>
-      <li>You will be automatically charged unless you cancel at least 24 hours before the trial ends</li>
-      <li>Subscriptions auto-renew unless cancelled at least 24 hours before the renewal date</li>
-      <li>Manage or cancel subscriptions via your iOS or Android account settings</li>
-      <li>Removing the App from your device does not cancel your subscription</li>
-      <li>No cancellation is permitted during an active subscription period</li>
-    </ul>
-    <p>All prices are in U.S. dollars and may vary by country. We reserve the right to modify subscription plans at any time.</p>
-  </div>
-
-  <div class="section">
-    <div class="section-num">X</div>
-    <h2>Third-Party Websites and Resources</h2>
-    <p>The App may link to third-party websites or services. We have no control over and accept no responsibility for the content of any such third-party sites. Those linked sites are provided "as is" for your convenience only. You assume all risk arising from your use of third-party websites or resources. Queries or complaints relating to third-party services must be directed to the relevant third-party operator.</p>
-  </div>
-
-  <div class="section">
-    <div class="section-num">XI</div>
-    <h2>Disclaimer of Warranties</h2>
-    <div class="caps-block">
-      YOUR USE OF THE APP AND ITS SERVICES IS AT YOUR SOLE RISK. THE SERVICES AND ALL MATERIALS, INFORMATION, SOFTWARE, AND CONTENT ARE PROVIDED "AS IS" AND "AS AVAILABLE." WE MAKE NO WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, TECHNICAL COMPATIBILITY, OR FITNESS FOR A PARTICULAR PURPOSE. WE DO NOT WARRANT THAT THE APP WILL BE UNINTERRUPTED, ERROR-FREE, OR FREE OF VIRUSES OR HARMFUL COMPONENTS.
+      These terms and conditions are effective as of January 2026.
     </div>
   </div>
 
   <div class="section">
-    <div class="section-num">XII</div>
-    <h2>Limitation of Liability</h2>
-    <div class="caps-block">
-      IN NO EVENT SHALL WE BE LIABLE FOR ANY DIRECT OR INDIRECT DAMAGES ARISING OUT OF OR IN ANY WAY RELATED TO THE APP OR ITS SERVICES. WE SHALL NOT BE LIABLE UNDER ANY CIRCUMSTANCES FOR SPECIAL, CONSEQUENTIAL, INCIDENTAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR LOSS OF PROFIT OR REVENUES, EVEN IF WE HAVE BEEN SPECIFICALLY ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. WE SHALL NOT BE LIABLE FOR DAMAGES RELATING TO PRODUCTS, SERVICES, OR INFORMATION PROVIDED BY THIRD PARTIES ACCESSED THROUGH THE APP.
-    </div>
+    <div class="section-num">6</div>
+    <h2>Handling of Apple's Refund Request</h2>
+    <p>We will share your consumption data with Apple to evaluate your refund request.</p>
   </div>
 
   <div class="section">
-    <div class="section-num">XIII</div>
-    <h2>Legal Compliance</h2>
-    <p>You represent and warrant that: (i) you are not located in a country subject to a U.S. Government embargo or designated as a "terrorist supporting" country; and (ii) you are not listed on any U.S. Government prohibited or restricted parties list.</p>
-  </div>
-
-  <div class="section">
-    <div class="section-num">XIV</div>
-    <h2>Third-Party Beneficiary</h2>
-    <p>You acknowledge and agree that Apple and Apple's subsidiaries are third-party beneficiaries of this Agreement, and upon your acceptance, Apple will have the right to enforce this Agreement as a third-party beneficiary.</p>
-  </div>
-
-  <div class="section">
-    <div class="section-num">XV</div>
-    <h2>Governing Law and Dispute Resolution</h2>
-    <p>This Agreement shall be governed by and construed in accordance with the laws of the State of New York, without regard to choice of law principles. Any claims shall be decided exclusively by courts of competent jurisdiction in New York, New York.</p>
-    <p>If you wish to seek relief from us, you agree to waive the ability to pursue class action. For any dispute, both parties agree to first send a written notice providing a reasonable description of the dispute and a proposed resolution. We will engage in good-faith dialogue for up to sixty (60) days before commencing formal legal proceedings.</p>
-  </div>
-
-  <div class="section">
-    <div class="section-num">XVI</div>
-    <h2>Termination</h2>
-    <p>We reserve the right to terminate this Agreement at any time at our sole discretion. Upon termination: (a) all rights and licenses granted to you will immediately terminate; and (b) you must cease all use of the App.</p>
-  </div>
-
-  <div class="section">
-    <div class="section-num">XVII</div>
-    <h2>Severability</h2>
-    <p>If any provision of this Agreement is found to be illegal, invalid, or unenforceable, that provision will be modified to the minimum extent necessary or, if not possible, deleted. The remaining provisions will continue in full force and effect. You may not assign or transfer your rights or obligations under this Agreement to any other person.</p>
-  </div>
-
-  <div class="section">
-    <div class="section-num">XVIII</div>
-    <h2>Contact Information</h2>
-    <p>If you have any questions about this Agreement or the App, please contact us:</p>
-    <p>📧 <a href="mailto:clipicaiapp@gmail.com">clipicaiapp@gmail.com</a></p>
-    <p>Copyright © 2026 Clipic. All Rights Reserved.</p>
+    <div class="section-num">7</div>
+    <h2>Contact Us</h2>
+    <p>If you have any questions or suggestions about these Terms and Conditions, please do not hesitate to contact the Service Provider:</p>
+    <p><strong>Clipic</strong><br>
+    📧 <a href="mailto:clipicaiapp@gmail.com">clipicaiapp@gmail.com</a></p>
   </div>
 
 </div>
