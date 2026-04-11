@@ -27,8 +27,6 @@
       line-height: 1.8;
       min-height: 100vh;
     }
-
-    /* Background grain */
     body::before {
       content: '';
       position: fixed;
@@ -37,7 +35,6 @@
       pointer-events: none;
       z-index: 0;
     }
-
     header {
       position: sticky;
       top: 0;
@@ -68,7 +65,6 @@
       transition: color 0.2s;
     }
     nav a:hover { color: var(--text); }
-
     .hero {
       position: relative;
       z-index: 1;
@@ -103,7 +99,6 @@
       border-left: 2px solid var(--accent);
       padding-left: 14px;
     }
-
     .content {
       position: relative;
       z-index: 1;
@@ -111,7 +106,6 @@
       margin: 0 auto;
       padding: 0 40px 100px;
     }
-
     .section {
       margin-bottom: 52px;
       padding: 36px 40px;
@@ -128,7 +122,6 @@
       height: 2px;
       background: linear-gradient(90deg, var(--accent) 0%, transparent 60%);
     }
-
     .section-num {
       font-size: 0.7rem;
       letter-spacing: 0.2em;
@@ -137,7 +130,6 @@
       font-weight: 500;
       margin-bottom: 12px;
     }
-
     h2 {
       font-family: var(--heading-font);
       font-size: 1.45rem;
@@ -146,10 +138,18 @@
       margin-bottom: 18px;
       color: var(--text);
     }
-
+    h3 {
+      font-family: var(--body-font);
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--text);
+      margin: 22px 0 8px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-size: 0.78rem;
+    }
     p { margin-bottom: 14px; color: #c8c8d8; font-size: 0.935rem; }
     p:last-child { margin-bottom: 0; }
-
     ul {
       list-style: none;
       margin: 12px 0 14px;
@@ -170,7 +170,6 @@
       color: var(--accent);
       font-weight: 700;
     }
-
     .highlight-box {
       background: var(--accent-soft);
       border: 1px solid rgba(124,106,247,0.25);
@@ -180,10 +179,8 @@
       font-size: 0.9rem;
       color: #d0cef8;
     }
-
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
-
     footer {
       position: relative;
       z-index: 1;
@@ -199,7 +196,6 @@
     .footer-links { display: flex; gap: 24px; }
     .footer-links a { color: var(--muted); font-size: 0.85rem; }
     .footer-copy { color: var(--muted); font-size: 0.8rem; width: 100%; }
-
     @media (max-width: 640px) {
       header { padding: 16px 20px; }
       .hero { padding: 48px 20px 32px; }
@@ -228,129 +224,93 @@
 <div class="content">
 
   <div class="section">
-    <div class="section-num">I</div>
-    <h2>Introduction</h2>
-    <p>Clipic ("we," "us," or "our") takes your privacy seriously. This Privacy Policy explains our data protection practices and describes the types of information we may process when you install and/or use the Clipic mobile application (the "App").</p>
-    <p>When we refer to personal data (or personal information), we mean any information relating to a natural person who can be identified, directly or indirectly. Our Privacy Policy applies to all users and others who access the App ("Users").</p>
+    <div class="section-num">Intro</div>
+    <h2>Overview</h2>
+    <p>This privacy policy applies to the Clipic application (hereby referred to as "Application") for mobile devices, created by Clipic (hereby referred to as "Service Provider"). The Application is provided as a Freemium service and is intended for use "AS IS".</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">1</div>
+    <h2>Information Collection and Use</h2>
+    <p>The Application collects information when you download and use it. This includes:</p>
+    <ul>
+      <li><strong>Device Information:</strong> IP address, operating system, and app usage statistics (time spent, pages visited)</li>
+      <li><strong>User-Provided Content:</strong> To provide core AI features, the Service Provider requires access to your Email and User-Selected Media (Photos, Images, and Videos)</li>
+      <li><strong>Text Prompts:</strong> The written descriptions you provide to guide the AI generation process</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-num">2</div>
+    <h2>AI Data Processing and Third-Party Sharing</h2>
+    <p>To provide our AI video and image generation features, the Application transmits user-provided content to third-party AI infrastructure providers.</p>
+
+    <h3>A. What Data is Sent</h3>
+    <ul>
+      <li>User-selected photos</li>
+      <li>Video clips</li>
+      <li>Text prompts</li>
+    </ul>
+
+    <h3>B. Who the Data is Sent To</h3>
+    <p>These providers include, but are not limited to:</p>
+    <ul>
+      <li>Google (Veo series, Imagen series, Google Cloud)</li>
+      <li>OpenAI (GPT Image, Sora)</li>
+      <li>fal.ai and Replicate (Infrastructure API connectors)</li>
+      <li>Other AI infrastructure providers as required to deliver requested features</li>
+    </ul>
+
+    <h3>C. Purpose and Protection</h3>
+    <p>Data is transmitted solely to generate the requested AI content. These providers are contractually or legally prohibited from using your personal media for their own independent purposes. We do not use your personal data to train third-party AI models without your explicit consent.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-num">3</div>
+    <h2>Face Data Policy</h2>
+    <p>The Application may process photos or videos containing faces to apply specific artistic styles or visual effects.</p>
+    <ul>
+      <li><strong>No Biometric Identification:</strong> We do not use face data to identify, authenticate, or create biometric profiles of users</li>
+      <li><strong>Processing &amp; Retention:</strong> Face data is processed on-the-fly by AI providers. We do not store face data beyond the time required to generate output. Partners must delete such data after processing (typically within 24 hours)</li>
+    </ul>
     <div class="highlight-box">
-      ⚠️ Please read this Privacy Policy carefully. When you use the App, you acknowledge that you have read, understood, and agree to be bound by these terms.
+      Face data is never retained, sold, or used for identification purposes.
     </div>
-    <p>For the purposes of the GDPR, we are the data controller, unless otherwise stated.</p>
-
-    <p><strong>California Residents (CCPA):</strong> Under the California Consumer Privacy Act of 2018, California residents have the right to request: the categories of personal information processed; the sources from which it is obtained; the purpose of processing; the categories of third parties with whom it is shared; and the specific personal information collected about you. Contact us at <a href="mailto:clipicaiapp@gmail.com">clipicaiapp@gmail.com</a> to submit a request. We do not sell any of your personal data to third parties.</p>
   </div>
 
   <div class="section">
-    <div class="section-num">II</div>
-    <h2>Information We Process</h2>
-
-    <p><strong>Functional Information</strong></p>
-    <p>We process the following personal information when you use the App. This is necessary for adequate performance of the contract between you and us:</p>
+    <div class="section-num">4</div>
+    <h2>Third-Party Access for Analytics and Operations</h2>
+    <p>The Application uses third-party services for analytics, monetization, and stability:</p>
     <ul>
-      <li>Content Information – photos, videos, and other media you upload or create using the App</li>
-      <li>Contact Information – name and email address when you contact us via email or support form</li>
+      <li><strong>Infrastructure:</strong> Google Play Services, Firebase (Crashlytics &amp; Analytics)</li>
+      <li><strong>Monetization:</strong> AdMob, RevenueCat</li>
+      <li><strong>Engagement &amp; Analytics:</strong> Facebook SDK, Amplitude</li>
     </ul>
-    <p>We collect, store and process this information via our cloud storage provider (Amazon Web Services, Inc.).</p>
+  </div>
 
-    <p><strong>Automatically Processed Information</strong></p>
-    <p>When you use the App, some information about your device and behavior may be processed automatically. This information is generally non-personal and we access it in aggregated form to improve the App experience.</p>
+  <div class="section">
+    <div class="section-num">5</div>
+    <h2>User Consent and Opt-Out Rights</h2>
+    <p>By using the AI generation features, you explicitly consent to the transmission of your media to AI providers.</p>
     <ul>
-      <li>Device Details – type, OS version, manufacturer, screen size, memory usage</li>
-      <li>Network Information – carrier, network type, IP address, session duration</li>
-      <li>Location-related – country/region based on IP, language, time zone</li>
-      <li>Device Identifiers – IDFA (iOS) / Advertising ID (Android)</li>
-      <li>App Usage – events, interactions, in-app purchase activity</li>
-      <li>Log Files – access times, feature interactions, crash reports</li>
+      <li><strong>Opt-Out:</strong> You can stop all data collection by uninstalling the Application</li>
+      <li><strong>Data &amp; Account Deletion:</strong> You can delete your account and all associated data at any time using the "Delete Account" function within the Application, or by contacting us at <a href="mailto:support@clipic.app">support@clipic.app</a></li>
     </ul>
-
-    <p><strong>AI Processing</strong></p>
-    <p>To provide AI-powered features, we securely transmit user-submitted content to Google LLC (United States) via Google Cloud. When you upload media or enter a text prompt and initiate AI generation, the following may be transmitted: uploaded photos, uploaded videos, text prompts, and technical metadata necessary to process the request. This data is transmitted solely to generate the AI content you requested, using encrypted connections and minimum necessary data. Google processes this data in accordance with its applicable privacy and security standards. We do not sell this data or use it for advertising.</p>
-
-    <p><strong>Payment Information</strong></p>
-    <p>Our payment providers (Apple / Google) are responsible for billing and processing in-app purchases. We do not access or store your credit or debit card information.</p>
   </div>
 
   <div class="section">
-    <div class="section-num">III</div>
-    <h2>Purposes of Processing</h2>
-    <ul>
-      <li>To make our service available and perform requested features</li>
-      <li>To improve, test, and monitor the effectiveness of the App</li>
-      <li>To provide interest-based advertising or targeted content</li>
-      <li>To communicate with you via newsletters, notifications, and support responses</li>
-      <li>To prevent fraud, spam, and enforce our Terms of Use</li>
-    </ul>
-    <p>If new processing purposes arise, we will update this Privacy Policy and notify you accordingly.</p>
-  </div>
-
-  <div class="section">
-    <div class="section-num">IV</div>
-    <h2>Sharing Your Information</h2>
-    <p>We share your information with third parties only as described in this Privacy Policy. We do not rent or sell your personal data. We may share information from cookies, log files, and device identifiers with third-party service providers who process data on our behalf:</p>
-    <ul>
-      <li>Google LLC (Firebase Analytics, Crashlytics, AdMob) – Analytics / Ads – USA</li>
-      <li>Adjust GmbH – Analytics – Germany</li>
-      <li>Facebook Inc. (Meta) – Analytics and Marketing – USA</li>
-      <li>Amazon Web Services, Inc. – Cloud Storage – USA</li>
-    </ul>
-    <p>We are not responsible for how third parties use your personal data in violation of our instructions. Links to third-party services within the App are not covered by this Policy.</p>
-  </div>
-
-  <div class="section">
-    <div class="section-num">V</div>
-    <h2>International Data Transfers</h2>
-    <p>We operate globally and may transfer your information to countries that may not have the same data protection laws as your jurisdiction. We take steps to ensure recipients provide appropriate protection in accordance with applicable law. By using the App, you agree to such transfers.</p>
-  </div>
-
-  <div class="section">
-    <div class="section-num">VI</div>
-    <h2>Data Retention</h2>
-    <p>We generally retain your personal information for as long as necessary to provide the App's functionality and comply with legal obligations. You may request deletion of your data by contacting us at <a href="mailto:clipicaiapp@gmail.com">clipicaiapp@gmail.com</a>. Some data may be retained for taxation, accounting, audit, or fraud prevention purposes as required by law.</p>
-  </div>
-
-  <div class="section">
-    <div class="section-num">VII</div>
-    <h2>Your Rights</h2>
-    <ul>
-      <li>Data Access and Portability – request copies of your personal data</li>
-      <li>Correction – request correction of inaccurate data</li>
-      <li>Deletion – request deletion of your personal data</li>
-      <li>Restriction – request limitation of how your data is used</li>
-      <li>Objection – object to processing for direct marketing purposes</li>
-    </ul>
-    <p>To exercise any of these rights, contact us at <a href="mailto:clipicaiapp@gmail.com">clipicaiapp@gmail.com</a>.</p>
-  </div>
-
-  <div class="section">
-    <div class="section-num">VIII</div>
-    <h2>Opt-Out Options</h2>
-    <p><strong>Marketing Tracking:</strong> On iOS, go to Settings › Privacy › Tracking. On Android, go to Settings › Google › Ads › Opt out of Ads Personalization. You can also visit <a href="https://youradchoices.com" target="_blank">youradchoices.com</a>.</p>
-    <p><strong>Location Data:</strong> On iOS 11+, go to Settings › Privacy › Location Services and set the App to "Never". On Android 5.0+, go to Settings › Apps › Clipic › Permissions › Location.</p>
-  </div>
-
-  <div class="section">
-    <div class="section-num">IX</div>
-    <h2>Security</h2>
-    <p>We implement appropriate technical and organizational measures to protect your personal information from loss, misuse, and unauthorized access. All data in transit is encrypted. However, no method of transmission over the Internet is 100% secure. In the event of a data breach, we will notify you promptly in compliance with applicable law.</p>
-  </div>
-
-  <div class="section">
-    <div class="section-num">X</div>
+    <div class="section-num">6</div>
     <h2>Children's Privacy</h2>
-    <p>Clipic is not intended for children under the age of 18. We do not knowingly collect personal information from anyone under 18. If you believe we have inadvertently collected such information, please contact us immediately at <a href="mailto:clipicaiapp@gmail.com">clipicaiapp@gmail.com</a> and we will delete it promptly.</p>
+    <p>The Application does not knowingly collect data from children under the age of 13. If such data is discovered, it will be deleted immediately. If you believe we have inadvertently collected such information, please contact us at <a href="mailto:support@clipic.app">support@clipic.app</a>.</p>
   </div>
 
   <div class="section">
-    <div class="section-num">XI</div>
-    <h2>Changes to This Policy</h2>
-    <p>This Privacy Policy is updated regularly. Whenever we make changes, we will post the updated policy on this page with a new effective date. For material changes that affect your rights, we will notify you prominently before they take effect. Your continued use of the App after changes are posted constitutes your acceptance of the revised policy.</p>
-  </div>
-
-  <div class="section">
-    <div class="section-num">XII</div>
+    <div class="section-num">7</div>
     <h2>Contact Us</h2>
-    <p>If you have any questions about this Privacy Policy, your personal data, or our practices, please contact us:</p>
-    <p>📧 <a href="mailto:clipicaiapp@gmail.com">clipicaiapp@gmail.com</a></p>
+    <p>If you have questions regarding privacy, please contact:</p>
+    <p><strong>Clipic</strong><br>
+    📧 <a href="mailto:support@clipic.app">support@clipic.app</a></p>
   </div>
 
 </div>
